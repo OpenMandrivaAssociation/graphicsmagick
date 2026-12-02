@@ -27,8 +27,8 @@
 
 Summary:	An X application for displaying and manipulating images
 Name:		graphicsmagick
-Version:	1.3.49
-Release:	2
+Version:	1.3.50
+Release:	1
 License:	GPLv2+
 Group:		Graphics
 Url:		https://www.graphicsmagick.org/
